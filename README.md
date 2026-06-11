@@ -12,7 +12,7 @@
 
 I'm a grad student at the **University of New Haven** finishing up my MS in Business Analytics (May 2026 🎓) and honestly? I love what I do. There's something genuinely satisfying about taking a messy spreadsheet or a database no one's touched in months and turning it into a story that actually helps people make decisions.
 
-I've spent the last two years diving deep into Python, R, SQL, Tableau, Power BI, forecasting, data mining, and even supply chain analytics. My GPA is 3.89 not because I'm trying to brag, but because this stuff genuinely excites me and it shows.
+I've spent the last two years diving deep into Python, R, SQL, Tableau, Power BI, forecasting, data mining, and even supply chain analytics. My GPA is 3.9 not because I'm trying to brag, but because this stuff genuinely excites me and it shows.
 
 I'm based in **New York City** and I'm actively looking for **Business Analyst roles in NYC** starting May 2026. I'm on an F-1 visa and will be OPT-eligible, so no sponsorship headaches upfront.
 
